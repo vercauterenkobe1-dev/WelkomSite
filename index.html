@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Rooms Projects</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#07152e,#102a52,#0d1f3b);
+            color:white;
+            min-height:100vh;
+        }
+
+        header{
+            text-align:center;
+            padding:80px 20px 60px;
+        }
+
+        header h1{
+            font-size:3.5rem;
+            margin-bottom:20px;
+        }
+
+        header p{
+            font-size:1.2rem;
+            color:#d7e4ff;
+            max-width:700px;
+            margin:auto;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding-bottom:80px;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:2.2rem;
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:rgba(255,255,255,.08);
+            backdrop-filter:blur(18px);
+            border-radius:20px;
+            padding:30px;
+            border:1px solid rgba(255,255,255,.15);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 20px 40px rgba(0,0,0,.4);
+        }
+
+        .card h3{
+            font-size:2rem;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            line-height:1.7;
+            color:#d8e2ff;
+            margin-bottom:25px;
+        }
+
+        .button{
+            display:inline-block;
+            text-decoration:none;
+            background:#4ea1ff;
+            color:white;
+            padding:14px 24px;
+            border-radius:12px;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        .button:hover{
+            background:#71b5ff;
+        }
+
+        footer{
+            text-align:center;
+            padding:40px;
+            color:#a7b6d8;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+
+<h1>🌌 Welkom bij de Blue Rooms Project Website</h1>
+
+<p>
+Welkom op de officiële projectwebsite van Blue Rooms.
+Hier vind je projecten die ontwikkeld worden en die je kunt bekijken en uitproberen.
+</p>
+
+</header>
+
+<div class="container">
+
+<h2>Projecten</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<h3>📝 Takenhelden</h3>
+
+<p>
+
+Takenhelden is een webapp voor gezinnen waarmee ouders en kinderen
+samen taken kunnen beheren.
+
+Kinderen kunnen taken uitvoeren, punten verdienen en deze inwisselen
+voor leuke beloningen.
+
+Ouders kunnen taken toevoegen, ingezonden bewijzen controleren en
+de voortgang van het gezin opvolgen.
+
+Via onderstaande knop kun je de online demo bekijken om te zien hoe
+de applicatie eruitziet.
+
+</p>
+
+<a class="button"
+href="https://vercauterenkobe1-dev.github.io/Takenhelden/#"
+target="_blank">
+
+Bekijk Takenhelden
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Blue Rooms Project
+
+</footer>
+
+</body>
+</html>
